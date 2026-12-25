@@ -13,7 +13,7 @@ Repozytorium zawierające moje projekty inżynierskie i dokumentację techniczn�
   * `zebatka.pdf` – rysunek wykonawczy 2D
   * `zebatka_podglad.png` – podgląd modelu
 
-![Podgląd zębatki]()
+![Podgląd zębatki](imape.png)
 
 ## Narzędzia i rozwój
 * AutoCAD (aktualnie)
